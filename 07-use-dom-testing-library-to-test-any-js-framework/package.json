@@ -12,13 +12,13 @@
   "dependencies": {
     "dom-testing-library": "3.13.0",
     "from-html": "0.3.3",
-    "jest": "23.6.0",
+    "jest": "30.3.0",
     "jquery": "3.5.0",
     "mithril": "1.1.7",
     "react": "16.6.3",
     "react-dom": "16.6.3",
-    "svelte": "2.15.3",
-    "vue": "2.5.18"
+    "svelte": "5.53.5",
+    "vue": "3.0.0"
   },
   "devDependencies": {
     "@babel/core": "7.2.0",
