@@ -12,12 +12,12 @@
   "dependencies": {
     "dom-testing-library": "3.13.0",
     "from-html": "0.3.3",
-    "jest": "23.6.0",
+    "jest": "30.4.2",
     "jquery": "3.5.0",
     "mithril": "1.1.7",
     "react": "16.6.3",
     "react-dom": "16.6.3",
-    "svelte": "2.15.3",
+    "svelte": "5.55.7",
     "vue": "2.5.18"
   },
   "devDependencies": {
